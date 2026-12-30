@@ -6,7 +6,7 @@ I build responsive web applications with modern Angular (v17+), TypeScript, RxJS
 AI-assisted development (Claude Code) to deliver full-stack features and native apps. I have 1.8+ years
 of experience, including an eight-application clinic management suite and a 20+ component Angular UI library.
 
-[Portfolio](https://kannan-dev-01.github.io/portfolio-2.0/) ·
+[Portfolio](https://kannan-dev-01.github.io/portfolio-3.0/) ·
 [LinkedIn](https://www.linkedin.com/in/gokulakannan03/) ·
 [Email](mailto:kannan231600@gmail.com)
 
@@ -23,7 +23,7 @@ of experience, including an eight-application clinic management suite and a 20+ 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Portfolio 2.0](https://github.com/Kannan-Dev-01/portfolio-2.0) | My portfolio site with a 3D guide character and a downloadable resume. [Live site](https://kannan-dev-01.github.io/portfolio-2.0/) | Angular 21, SSR prerender, Three.js |
+| [Portfolio 3.0](https://github.com/Kannan-Dev-01/portfolio-3.0) | My portfolio site: a plain, editorial one-page design with real app screenshots and a downloadable resume. [Live site](https://kannan-dev-01.github.io/portfolio-3.0/) | Angular 21, SSR prerender, SCSS |
 | [KanakX](https://github.com/Kannan-Dev-01/kanakx) | Offline budget, expense and bill-split tracker for Android, with unit tests in CI. [APK](https://github.com/Kannan-Dev-01/kanakx/releases/latest) | Angular, Signals, Capacitor, Vitest |
 | [Nenai](https://github.com/Kannan-Dev-01/nenai) | Eye-drop and medicine reminder for Android with an alarm that rings until answered. [APK](https://github.com/Kannan-Dev-01/nenai/releases/latest) | React, TypeScript, Capacitor, Java |
 
